@@ -10,7 +10,7 @@ Each notebook moves the agent one step further from "chatbot" toward
 human oversight.
 
 ## Workshop 1: Tools — Outbreak Triage Agent
-**[`Agentic_AI_101_Outbreak_Triage_Agent.ipynb`](./Agentic_AI_101_Outbreak_Triage_Agent.ipynb)**
+**[Outbreak triage agent](./Agentic_AI_101_Outbreak_Triage_Agent%20%281%29.ipynb)**
 
 Introduces agentic AI as tool-using and reasoning, not just chatting. The
 agent takes in an ambiguous public health rumor, searches the live web to
@@ -21,7 +21,7 @@ Low/Medium/High — instead of a free-text paragraph.
 structured output, the Thought → Action → Observation loop.
 
 ## Workshop 2: Memory — RAG Policy Agent
-**[`Agentic_AI_102_RAG_Policy_Agent.ipynb`](./Agentic_AI_102_RAG_Policy_Agent.ipynb)**
+**[Policy assistant with retrieval-augmented generation](./Agentic_AI_102_RAG_Policy_Agent%20%281%29.ipynb)**
 
 Gives the agent long-term memory via Retrieval-Augmented Generation (RAG).
 Instead of searching the open web, the agent reads a specific policy
@@ -33,7 +33,7 @@ document doesn't cover.
 grounded (non-hallucinated) answers.
 
 ## Workshop 3: Teams — Multi-Agent Advisory Drafting with Human-in-the-Loop
-**[`Agentic_AI_103_MultiAgent_HITL.ipynb`](./Agentic_AI_103_MultiAgent_HITL.ipynb)**
+**[Multi-agent advisory drafting with human approval](./Agentic_AI_103_MultiAgent_HITL%20%281%29.ipynb)**
 
 Moves from a single agent to a specialized team: a Researcher, a Writer,
 and a Reviewer collaborate to draft a public health advisory — with a
